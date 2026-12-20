@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Bird Lite",
+  "version": "1.0.0",
+  "description": "Navigate shared Reels in Instagram DMs with Previous/Next carousel arrows, a clean sender sidebar, Comments toggle, and quick emoji reactions.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Bird Lite"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.instagram.com/*"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

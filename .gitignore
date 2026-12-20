@@ -1,0 +1,7 @@
+PROJECT.md
+GITHUB_DETAILS.md
+*.zip
+*.crx
+*.pem
+.DS_Store
+Thumbs.db
